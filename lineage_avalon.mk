@@ -22,8 +22,8 @@ PRODUCT_MODEL := CPH2661
 PRODUCT_GMS_CLIENTID_BASE := android-oneplus
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="qssi_64-user 16 BP2A.250605.015 1788854475117 release-keys" \
-    BuildFingerprint=OnePlus/CPH2661IN/OP5E93L1:16/UKQ1.231108.001/U.R4T2.13f29d2_11cef45_11678cd:user/release-keys \
+    BuildDesc="qssi_64-user 16 BP2A.250605.015 1794566489228 release-keys" \
+    BuildFingerprint=OnePlus/CPH2661IN/OP5E93L1:16/UKQ1.231108.001/U.R4T2.3a4386e-1345da9-1346348:user/release-keys \
     DeviceName=OP5E93L1 \
     DeviceProduct=CPH2661 \
     SystemDevice=OP5E93L1 \
